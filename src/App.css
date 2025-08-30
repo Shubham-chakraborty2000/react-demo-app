@@ -1,0 +1,6 @@
+/* Minimal styles for a clean base */
+#root {
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 1.5rem;
+}
